@@ -1,8 +1,9 @@
 name: Collect YouTube Stats
 
 on:
-  schedule:
-    - cron: '0 9 * * *'  # Daily at 09:00 UTC
+  # PAUSED: daily schedule disabled. Uncomment to resume.
+  # schedule:
+  #   - cron: '0 9 * * *'  # Daily at 09:00 UTC
   workflow_dispatch:      # Allow manual run from GitHub UI
 
 permissions:
